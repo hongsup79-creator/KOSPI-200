@@ -9,7 +9,9 @@
   (참고: jblee1031/ETF_trend 와 같은 출처)
   - 구성종목          : 지수 추종 ETF 보유종목 (네이버 wisereport)
                         코스피200 = KODEX 200(069500), 코스닥150 = KODEX 코스닥150(229200)
-  - 국내 일별 종가    : 네이버 차트 (fchart.stock.naver.com)
+  - 국내 일별 종가    : 네이버 차트 (fchart.stock.naver.com) — 넥스트레이드 애프터마켓이 섞인 통합 종가
+                        → 구성종목은 야후 파이낸스(.KS/.KQ) 거래소 정규장 종가로 덮어씀(krx_overlay)
+                        ※ '26.12. 진단: 코나아이 12/2 정규장 19,360 vs 네이버 22,450
   - 미국 일별 종가    : 야후 파이낸스
   - 업종(섹터)        : 네이버 업종 분류 (실패 시 한국거래소 KIND)
 
@@ -524,6 +526,48 @@ def drop_intraday(df):
     return df
 
 
+NXT_START = pd.Timestamp("2025-03-04")   # 넥스트레이드 출범일 — 이전은 네이버 = 정규장
+
+
+def yahoo_close(code, suffix):
+    """야후 파이낸스 일봉 → Series(날짜 → 거래소 정규장 종가)"""
+    j = _get(f"https://query1.finance.yahoo.com/v8/finance/chart/{code}{suffix}?range=2y&interval=1d")
+    res = ((j or {}).get("chart") or {}).get("result") or []
+    if not res:
+        return None
+    ts = res[0].get("timestamp") or []
+    cl = (res[0].get("indicators", {}).get("quote") or [{}])[0].get("close") or []
+    s = {pd.Timestamp(datetime.fromtimestamp(t, KST).date()): float(x) for t, x in zip(ts, cl) if x}
+    return pd.Series(s, dtype=float).sort_index() if s else None
+
+
+def krx_overlay(price, hi, lo, suffix, tol=0.005):
+    """네이버 통합 종가를 거래소 정규장 종가로 교체.
+    야후 값이 그날 네이버 고가~저가 안에 있을 때만 채택(분할 전 수정주가·이상값 차단). 실패 종목은 네이버 그대로"""
+    cols = list(price.columns)
+
+    def one(c):
+        try:
+            return yahoo_close(c, suffix)
+        except Exception:
+            return None
+    got, changed = 0, 0
+    price = price.copy()
+    for c, ys in zip(cols, pmap(one, cols)):
+        if ys is None:
+            continue
+        got += 1
+        y = ys.reindex(price.index)
+        ok = (y.notna() & (price.index >= NXT_START)
+              & (y >= lo[c] * (1 - tol)) & (y <= hi[c] * (1 + tol)))
+        changed += int((ok & ((y - price[c]).abs() > 0.5)).sum())
+        price.loc[ok, c] = y[ok]
+    print(f"  정규장 종가(야후) {got}/{len(cols)}종목 수신, 넥스트레이드 혼입 {changed}건 교정")
+    if cols and got < len(cols) * 0.5:
+        warn(f"야후 정규장 종가를 {got}/{len(cols)}종목만 받았습니다 — 나머지는 넥스트레이드가 섞인 네이버 종가입니다.")
+    return price
+
+
 def adjust_splits(price, extra=()):
     """하루 ±30%(가격제한폭)를 넘는 변동은 액면분할·병합 같은 기업행위로 보고 그 이전 가격을 비율만큼 보정.
     (데이터가 이미 수정주가면 이런 변동이 없으므로 아무것도 바뀌지 않음)
@@ -551,6 +595,7 @@ def fetch_real(ix, sectors, caps=None, name_map=None):
     caps = caps or {}
     stocks = [(c, n, cap or caps.get(c, 0)) for c, n, cap in stocks]
     price, vol, (hi, lo) = fetch_prices([c for c, *_ in stocks], with_volume=True, with_hl=True)
+    price = krx_overlay(price, hi, lo, ix["suffix"])
     missing = [c for c, *_ in stocks if c not in price.columns or price[c].notna().sum() == 0]
     if missing:
         print(f"  시세 없음 {len(missing)}개 제외: {missing[:10]}")
