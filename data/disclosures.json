@@ -1,10 +1,70 @@
 {
- "updated": "2026-12-28 20:23",
+ "updated": "2026-12-30 02:56",
  "lookback_days": 30,
  "status": "ok",
- "count": 305,
+ "count": 310,
  "errors": [],
  "items": [
+  {
+   "date": "20261229",
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "group": "매수계획",
+   "type": "② 수주·계약",
+   "tone": "호재",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "삼성에스디에스",
+   "rcept_no": "20261229801039",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801039"
+  },
+  {
+   "date": "20261229",
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "group": "2027후보",
+   "type": "② 수주·계약",
+   "tone": "호재",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "삼성바이오로직스",
+   "rcept_no": "20261229800836",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800836"
+  },
+  {
+   "date": "20261229",
+   "code": "042660",
+   "name": "한화오션",
+   "group": "보유",
+   "type": "⑥ 위험 신호",
+   "tone": "강한 악재",
+   "title": "[기재정정]생산중단",
+   "filer": "한화오션",
+   "rcept_no": "20261229800819",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800819"
+  },
+  {
+   "date": "20261229",
+   "code": "009150",
+   "name": "삼성전기",
+   "group": "보유",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "특수관계인과의보험거래",
+   "filer": "삼성전기",
+   "rcept_no": "20261229000349",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000349"
+  },
+  {
+   "date": "20261229",
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "2027후보",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "박성열",
+   "rcept_no": "20261229000121",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121"
+  },
   {
    "date": "20261228",
    "code": "196170",
@@ -3667,6 +3727,18 @@
   }
  ],
  "alerts": [
+  {
+   "date": "20261229",
+   "code": "042660",
+   "name": "한화오션",
+   "group": "보유",
+   "type": "⑥ 위험 신호",
+   "tone": "강한 악재",
+   "title": "[기재정정]생산중단",
+   "filer": "한화오션",
+   "rcept_no": "20261229800819",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800819"
+  },
   {
    "date": "20261228",
    "code": "042660",
