@@ -25,9 +25,23 @@ def ma(xs, n):
     return round(sum(xs[-n:]) / n) if len(xs) >= n else None
 
 
+def rsi(c, n=2):
+    """Wilder 방식 n일 RSI (코너스 2일 RSI)"""
+    if len(c) <= n:
+        return None
+    g = sum(max(c[i] - c[i - 1], 0) for i in range(1, n + 1)) / n
+    lo = sum(max(c[i - 1] - c[i], 0) for i in range(1, n + 1)) / n
+    for i in range(n + 1, len(c)):
+        ch = c[i] - c[i - 1]
+        g = (g * (n - 1) + max(ch, 0)) / n
+        lo = (lo * (n - 1) + max(-ch, 0)) / n
+    return 100.0 if lo == 0 else round(100 - 100 / (1 + g / lo), 1)
+
+
 def summary(c, h, l):
     last = c[-1]
-    m5, m20, m60, m120 = ma(c, 5), ma(c, 20), ma(c, 60), ma(c, 120)
+    m5, m20, m60, m120, m200 = ma(c, 5), ma(c, 20), ma(c, 60), ma(c, 120), ma(c, 200)
+    r2 = rsi(c, 2)
     hi52 = max(h[-250:])
     stage = []
     if m5 and last < m5:
@@ -42,6 +56,11 @@ def summary(c, h, l):
         "close": last,
         "chg_pct": round((last / c[-2] - 1) * 100, 2) if len(c) > 1 else None,
         "ma5": m5, "ma20": m20, "ma60": m60, "ma120": m120,
+        "ma200": m200,
+        "gap200": round(last / m200 * 100) if m200 else None,
+        "rsi2": r2,
+        # 눌림 깊이: 200일선 위(이격도 110 이상) + 2일 RSI 10 이하 → 5일선 회복 양봉 나오면 A급 신호
+        "deep_pullback": bool(r2 is not None and r2 <= 10 and m200 and last >= m200 * 1.1),
         "gap20_pct": round((last / m20 - 1) * 100, 1) if m20 else None,
         "hi52": hi52, "hi52_pct": round((last / hi52 - 1) * 100, 1),
         "low5": min(l[-5:]), "low20": min(l[-20:]),
