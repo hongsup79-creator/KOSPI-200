@@ -1,4 +1,4 @@
-name: 공시·공매도 수집
+name: 공시·공매도·관심종목 수집
 
 on:
   schedule:
@@ -35,11 +35,16 @@ jobs:
         continue-on-error: true
         run: python scripts/collect_shorting.py
 
+      - name: 관심종목 일봉(지수 밖 종목 포함)
+        continue-on-error: true
+        run: python scripts/collect_watch_prices.py
+
       - name: 변경된 데이터 커밋
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A data/disclosures.json data/shorting.json
+          [ -f data/watchlist/charts.json ] && git add data/watchlist/charts.json || true
           [ -f data/cache/dart_corp_codes.json ] && git add data/cache/dart_corp_codes.json || true
           git diff --cached --quiet || git commit -m "data: 공시·공매도 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git pull --rebase -X theirs origin main
