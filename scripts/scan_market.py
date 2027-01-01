@@ -145,10 +145,11 @@ def main():
 
     rows = []
     for t in universe:
+      try:
         series = [data[d][t] for d in days if t in data[d]]
         if len(series) < 130:
             continue
-        o = [x[0] for x in series]; h = [x[1] for x in series]
+        o = [x[0] or x[3] for x in series]; h = [max(x[1], x[3]) for x in series]
         c = [x[3] for x in series]; amt = [x[5] for x in series]
         close = c[-1]
         m5, m20, m60, m120 = ma(c, 5), ma(c, 20), ma(c, 60), ma(c, 120)
@@ -175,6 +176,8 @@ def main():
             "aligned": m20 > m60 > m120, "rsi2": rsi2(c[-30:]),
             "in_watchlist": t in watch,
         })
+      except Exception as e:
+        log("계산 실패", t, e)
 
     r60s = sorted(x["r60_pct"] for x in rows if x["r60_pct"] is not None)
     cut = r60s[int(len(r60s) * 0.9)] if r60s else None
