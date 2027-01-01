@@ -1,0 +1,486 @@
+{
+ "updated": "2027-01-01 23:45",
+ "source": "pykrx(KRX) 전 종목 일봉",
+ "rules": "코스피·코스닥 전 종목 중 시가총액 3천억 원 이상(우선주·스팩 제외)을 매일 훑어\n세 종류의 주도 후보를 찾는다. 매수 신호가 아니라 '먼저 찾아 관찰에 올릴 종목' 목록이다.",
+ "status": "ok",
+ "date": "20261230",
+ "universe": 653,
+ "r60_top10_cut_pct": 25.0,
+ "missing_days": [],
+ "counts": {
+  "돌파": 3,
+  "주도": 9,
+  "EP": 2
+ },
+ "themes": [
+  {
+   "sector": "IT 서비스",
+   "count": 4,
+   "stocks": [
+    "지니언스",
+    "NHN",
+    "케이아이엔엑스",
+    "가비아"
+   ]
+  },
+  {
+   "sector": "전기·전자",
+   "count": 3,
+   "stocks": [
+    "KH바텍",
+    "슈프리마",
+    "에코프로머티"
+   ]
+  },
+  {
+   "sector": "유통",
+   "count": 2,
+   "stocks": [
+    "STX",
+    "매커스"
+   ]
+  },
+  {
+   "sector": "화학",
+   "count": 1,
+   "stocks": [
+    "나노신소재"
+   ]
+  },
+  {
+   "sector": "일반서비스",
+   "count": 1,
+   "stocks": [
+    "유수홀딩스"
+   ]
+  },
+  {
+   "sector": "기계·장비",
+   "count": 1,
+   "stocks": [
+    "엑시콘"
+   ]
+  },
+  {
+   "sector": "제약",
+   "count": 1,
+   "stocks": [
+    "삼천당제약"
+   ]
+  }
+ ],
+ "breakout": [
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "sector": "IT 서비스",
+   "cap_eok": 8299,
+   "close": 91400,
+   "open": 83900,
+   "chg_pct": 17.94,
+   "ma5": 77460,
+   "ma20": 67178,
+   "ma60": 41569,
+   "ma120": 28347,
+   "gap20_pct": 36.1,
+   "hi52": 100700,
+   "hi52_pct": -9.2,
+   "new_high": true,
+   "amt_eok": 6025,
+   "amt_ratio": 3.3,
+   "r20_pct": 92.6,
+   "r60_pct": 348.0,
+   "aligned": true,
+   "rsi2": 99.2,
+   "in_watchlist": true,
+   "tags": [
+    "돌파"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "181710",
+   "name": "NHN",
+   "sector": "IT 서비스",
+   "cap_eok": 27318,
+   "close": 84500,
+   "open": 79300,
+   "chg_pct": 6.96,
+   "ma5": 77920,
+   "ma20": 68400,
+   "ma60": 60793,
+   "ma120": 56964,
+   "gap20_pct": 23.5,
+   "hi52": 89100,
+   "hi52_pct": -5.2,
+   "new_high": true,
+   "amt_eok": 280,
+   "amt_ratio": 2.2,
+   "r20_pct": 30.8,
+   "r60_pct": 48.0,
+   "aligned": true,
+   "rsi2": 97.4,
+   "in_watchlist": true,
+   "tags": [
+    "돌파"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "121600",
+   "name": "나노신소재",
+   "sector": "화학",
+   "cap_eok": 11749,
+   "close": 97000,
+   "open": 90900,
+   "chg_pct": 6.59,
+   "ma5": 87100,
+   "ma20": 79600,
+   "ma60": 69308,
+   "ma120": 58376,
+   "gap20_pct": 21.9,
+   "hi52": 97400,
+   "hi52_pct": -0.4,
+   "new_high": true,
+   "amt_eok": 296,
+   "amt_ratio": 2.0,
+   "r20_pct": 27.1,
+   "r60_pct": 63.0,
+   "aligned": true,
+   "rsi2": 99.2,
+   "in_watchlist": true,
+   "tags": [
+    "돌파",
+    "주도"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  }
+ ],
+ "leader": [
+  {
+   "code": "011810",
+   "name": "STX",
+   "sector": "유통",
+   "cap_eok": 5263,
+   "close": 18360,
+   "open": 18360,
+   "chg_pct": 0.0,
+   "ma5": 18360,
+   "ma20": 18360,
+   "ma60": 12922,
+   "ma120": 8226,
+   "gap20_pct": 0.0,
+   "hi52": 18360,
+   "hi52_pct": 0.0,
+   "new_high": false,
+   "amt_eok": 0,
+   "amt_ratio": null,
+   "r20_pct": 0.0,
+   "r60_pct": 420.1,
+   "aligned": true,
+   "rsi2": 100.0,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": false,
+   "days_in_10": 1
+  },
+  {
+   "code": "000700",
+   "name": "유수홀딩스",
+   "sector": "일반서비스",
+   "cap_eok": 3349,
+   "close": 12860,
+   "open": 12870,
+   "chg_pct": 0.0,
+   "ma5": 12858,
+   "ma20": 9938,
+   "ma60": 7491,
+   "ma120": 6915,
+   "gap20_pct": 29.4,
+   "hi52": 12875,
+   "hi52_pct": -0.1,
+   "new_high": false,
+   "amt_eok": 7,
+   "amt_ratio": 0.2,
+   "r20_pct": 91.4,
+   "r60_pct": 92.2,
+   "aligned": true,
+   "rsi2": 72.0,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "060720",
+   "name": "KH바텍",
+   "sector": "전기·전자",
+   "cap_eok": 4960,
+   "close": 20950,
+   "open": 20300,
+   "chg_pct": 0.96,
+   "ma5": 18644,
+   "ma20": 17143,
+   "ma60": 13196,
+   "ma120": 11845,
+   "gap20_pct": 22.2,
+   "hi52": 21550,
+   "hi52_pct": -2.8,
+   "new_high": true,
+   "amt_eok": 662,
+   "amt_ratio": 1.3,
+   "r20_pct": 22.4,
+   "r60_pct": 80.8,
+   "aligned": true,
+   "rsi2": 96.1,
+   "in_watchlist": true,
+   "tags": [
+    "주도"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "121600",
+   "name": "나노신소재",
+   "sector": "화학",
+   "cap_eok": 11749,
+   "close": 97000,
+   "open": 90900,
+   "chg_pct": 6.59,
+   "ma5": 87100,
+   "ma20": 79600,
+   "ma60": 69308,
+   "ma120": 58376,
+   "gap20_pct": 21.9,
+   "hi52": 97400,
+   "hi52_pct": -0.4,
+   "new_high": true,
+   "amt_eok": 296,
+   "amt_ratio": 2.0,
+   "r20_pct": 27.1,
+   "r60_pct": 63.0,
+   "aligned": true,
+   "rsi2": 99.2,
+   "in_watchlist": true,
+   "tags": [
+    "돌파",
+    "주도"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "093320",
+   "name": "케이아이엔엑스",
+   "sector": "IT 서비스",
+   "cap_eok": 8701,
+   "close": 178300,
+   "open": 176100,
+   "chg_pct": 1.08,
+   "ma5": 177260,
+   "ma20": 175140,
+   "ma60": 163450,
+   "ma120": 150912,
+   "gap20_pct": 1.8,
+   "hi52": 180300,
+   "hi52_pct": -1.1,
+   "new_high": false,
+   "amt_eok": 9,
+   "amt_ratio": 0.9,
+   "r20_pct": 3.5,
+   "r60_pct": 41.5,
+   "aligned": true,
+   "rsi2": 71.3,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": false,
+   "days_in_10": 1
+  },
+  {
+   "code": "236200",
+   "name": "슈프리마",
+   "sector": "전기·전자",
+   "cap_eok": 5391,
+   "close": 77300,
+   "open": 70900,
+   "chg_pct": 10.43,
+   "ma5": 71260,
+   "ma20": 66125,
+   "ma60": 57962,
+   "ma120": 55352,
+   "gap20_pct": 16.9,
+   "hi52": 79900,
+   "hi52_pct": -3.3,
+   "new_high": true,
+   "amt_eok": 79,
+   "amt_ratio": 1.7,
+   "r20_pct": 35.4,
+   "r60_pct": 41.1,
+   "aligned": true,
+   "rsi2": 93.4,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "092870",
+   "name": "엑시콘",
+   "sector": "기계·장비",
+   "cap_eok": 9279,
+   "close": 71100,
+   "open": 69000,
+   "chg_pct": 1.57,
+   "ma5": 67100,
+   "ma20": 62205,
+   "ma60": 56685,
+   "ma120": 40596,
+   "gap20_pct": 14.3,
+   "hi52": 74700,
+   "hi52_pct": -4.8,
+   "new_high": false,
+   "amt_eok": 144,
+   "amt_ratio": 0.5,
+   "r20_pct": 15.6,
+   "r60_pct": 35.2,
+   "aligned": true,
+   "rsi2": 95.6,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": false,
+   "days_in_10": 1
+  },
+  {
+   "code": "079940",
+   "name": "가비아",
+   "sector": "IT 서비스",
+   "cap_eok": 6697,
+   "close": 49900,
+   "open": 49800,
+   "chg_pct": 0.5,
+   "ma5": 49440,
+   "ma20": 49232,
+   "ma60": 46628,
+   "ma120": 44424,
+   "gap20_pct": 1.4,
+   "hi52": 51200,
+   "hi52_pct": -2.5,
+   "new_high": false,
+   "amt_eok": 2,
+   "amt_ratio": 0.3,
+   "r20_pct": 2.9,
+   "r60_pct": 27.0,
+   "aligned": true,
+   "rsi2": 79.3,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": false,
+   "days_in_10": 1
+  },
+  {
+   "code": "093520",
+   "name": "매커스",
+   "sector": "유통",
+   "cap_eok": 4398,
+   "close": 36950,
+   "open": 35100,
+   "chg_pct": 5.42,
+   "ma5": 35690,
+   "ma20": 32182,
+   "ma60": 28823,
+   "ma120": 26441,
+   "gap20_pct": 14.8,
+   "hi52": 37350,
+   "hi52_pct": -1.1,
+   "new_high": true,
+   "amt_eok": 16,
+   "amt_ratio": 1.5,
+   "r20_pct": 22.1,
+   "r60_pct": 25.3,
+   "aligned": true,
+   "rsi2": 91.8,
+   "in_watchlist": false,
+   "tags": [
+    "주도"
+   ],
+   "overheated": false,
+   "days_in_10": 1
+  }
+ ],
+ "ep": [
+  {
+   "code": "450080",
+   "name": "에코프로머티",
+   "sector": "전기·전자",
+   "cap_eok": 28219,
+   "close": 39850,
+   "open": 33400,
+   "chg_pct": 18.42,
+   "ma5": 32420,
+   "ma20": 31165,
+   "ma60": 30287,
+   "ma120": 33052,
+   "gap20_pct": 27.9,
+   "hi52": 88800,
+   "hi52_pct": -55.1,
+   "new_high": false,
+   "amt_eok": 1136,
+   "amt_ratio": 15.9,
+   "r20_pct": 35.5,
+   "r60_pct": 4.9,
+   "aligned": false,
+   "rsi2": 98.9,
+   "in_watchlist": false,
+   "tags": [
+    "EP"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  },
+  {
+   "code": "000250",
+   "name": "삼천당제약",
+   "sector": "제약",
+   "cap_eok": 61224,
+   "close": 261000,
+   "open": 234500,
+   "chg_pct": 12.02,
+   "ma5": 212580,
+   "ma20": 198715,
+   "ma60": 189925,
+   "ma120": 180348,
+   "gap20_pct": 31.3,
+   "hi52": 1233000,
+   "hi52_pct": -78.8,
+   "new_high": false,
+   "amt_eok": 1052,
+   "amt_ratio": 4.4,
+   "r20_pct": 38.4,
+   "r60_pct": 26.1,
+   "aligned": true,
+   "rsi2": 98.5,
+   "in_watchlist": false,
+   "tags": [
+    "EP"
+   ],
+   "overheated": true,
+   "days_in_10": 1
+  }
+ ]
+}
