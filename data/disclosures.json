@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01 02:51",
+ "updated": "2027-01-01 23:34",
  "lookback_days": 30,
  "status": "ok",
- "count": 259,
+ "count": 276,
  "errors": [],
  "items": [
   {
@@ -208,6 +208,18 @@
    "filer": "박순철",
    "rcept_no": "20261231000024",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024"
+  },
+  {
+   "date": "20261230",
+   "code": "060720",
+   "name": "KH바텍",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "교환청구권행사",
+   "filer": "KH바텍",
+   "rcept_no": "20261230901310",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901310"
   },
   {
    "date": "20261230",
@@ -607,6 +619,18 @@
   },
   {
    "date": "20261224",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "[기재정정]타법인주식및출자증권취득결정",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261224800838",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800838"
+  },
+  {
+   "date": "20261224",
    "code": "008930",
    "name": "한미사이언스",
    "group": "매수계획",
@@ -616,6 +640,18 @@
    "filer": "한미사이언스",
    "rcept_no": "20261224800703",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800703"
+  },
+  {
+   "date": "20261224",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "[기재정정]타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261224800527",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800527"
   },
   {
    "date": "20261224",
@@ -907,6 +943,18 @@
   },
   {
    "date": "20261222",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "최대주주등소유주식변동신고서",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261222800795",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800795"
+  },
+  {
+   "date": "20261222",
    "code": "003670",
    "name": "포스코퓨처엠",
    "group": "보유",
@@ -928,6 +976,18 @@
    "filer": "포스코퓨처엠",
    "rcept_no": "20261222000578",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000578"
+  },
+  {
+   "date": "20261222",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "최창원",
+   "rcept_no": "20261222000575",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000575"
   },
   {
    "date": "20261222",
@@ -1699,6 +1759,18 @@
   },
   {
    "date": "20261216",
+   "code": "060720",
+   "name": "KH바텍",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "KH바텍",
+   "rcept_no": "20261216901853",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901853"
+  },
+  {
+   "date": "20261216",
    "code": "383310",
    "name": "에코프로에이치엔",
    "group": "보유",
@@ -1780,6 +1852,18 @@
    "filer": "삼성바이오로직스",
    "rcept_no": "20261216801930",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801930"
+  },
+  {
+   "date": "20261216",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "최대주주등소유주식변동신고서",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261216801862",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801862"
   },
   {
    "date": "20261216",
@@ -1903,6 +1987,18 @@
   },
   {
    "date": "20261216",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261216801368",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801368"
+  },
+  {
+   "date": "20261216",
    "code": "018260",
    "name": "삼성에스디에스",
    "group": "매수계획",
@@ -2020,6 +2116,18 @@
    "filer": "한화오션",
    "rcept_no": "20261216800082",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082"
+  },
+  {
+   "date": "20261216",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "최창원",
+   "rcept_no": "20261216000437",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000437"
   },
   {
    "date": "20261216",
@@ -2251,6 +2359,18 @@
   },
   {
    "date": "20261211",
+   "code": "060720",
+   "name": "KH바텍",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "타인에대한채무보증결정",
+   "filer": "KH바텍",
+   "rcept_no": "20261211901176",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901176"
+  },
+  {
+   "date": "20261211",
    "code": "192820",
    "name": "코스맥스",
    "group": "매수계획",
@@ -2431,6 +2551,42 @@
   },
   {
    "date": "20261210",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "② 수주·계약",
+   "tone": "호재",
+   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261210800591",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800591"
+  },
+  {
+   "date": "20261210",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "[기재정정]타인에대한채무보증결정(자회사의 주요경영사항)",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261210800526",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800526"
+  },
+  {
+   "date": "20261210",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "단기차입금증가결정(자회사의 주요경영사항)",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261210800516",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800516"
+  },
+  {
+   "date": "20261210",
    "code": "042660",
    "name": "한화오션",
    "group": "보유",
@@ -2491,6 +2647,18 @@
   },
   {
    "date": "20261209",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "③ 주주환원",
+   "tone": "호재",
+   "title": "주요사항보고서(자기주식취득신탁계약체결결정)(자회사의 주요경영사항)",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261209800470",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800470"
+  },
+  {
+   "date": "20261209",
    "code": "042660",
    "name": "한화오션",
    "group": "보유",
@@ -2536,6 +2704,18 @@
    "filer": "삼성전자",
    "rcept_no": "20261209800008",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+  },
+  {
+   "date": "20261209",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "filer": "DALTONINVESTMENTS,INC.",
+   "rcept_no": "20261209000536",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000536"
   },
   {
    "date": "20261209",
@@ -2791,6 +2971,18 @@
   },
   {
    "date": "20261204",
+   "code": "006120",
+   "name": "SK디스커버리",
+   "group": "매수계획",
+   "type": "② 수주·계약",
+   "tone": "호재",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "filer": "SK디스커버리",
+   "rcept_no": "20261204800693",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800693"
+  },
+  {
+   "date": "20261204",
    "code": "010120",
    "name": "LS ELECTRIC",
    "group": "2027후보",
@@ -2980,6 +3172,18 @@
    "filer": "허련",
    "rcept_no": "20261202000449",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449"
+  },
+  {
+   "date": "20261202",
+   "code": "060720",
+   "name": "KH바텍",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "교환청구권행사",
+   "filer": "KH바텍",
+   "rcept_no": "20261202900648",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900648"
   },
   {
    "date": "20261202",
