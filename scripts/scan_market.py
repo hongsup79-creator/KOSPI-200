@@ -95,7 +95,8 @@ def rsi2(c):
 def main():
     now = datetime.now(KST)
     base = {"updated": now.strftime("%Y-%m-%d %H:%M"), "source": "pykrx(KRX) 전 종목 일봉",
-            "rules": __doc__.split("\n\n")[1].strip()}
+            "rules": __doc__.split("\n\n")[1].strip(),
+            "note": "가격은 수정주가가 아니라 액면분할·감자 종목은 52주 고점 대비가 틀릴 수 있음"}
     try:
         from pykrx import stock
     except Exception as e:
@@ -147,7 +148,7 @@ def main():
     for t in universe:
       try:
         series = [data[d][t] for d in days if t in data[d]]
-        if len(series) < 130:
+        if len(series) < 130 or series[-1][4] == 0:   # 데이터 부족·오늘 거래 없음(거래정지) 제외
             continue
         o = [x[0] or x[3] for x in series]; h = [max(x[1], x[3]) for x in series]
         c = [x[3] for x in series]; amt = [x[5] for x in series]
