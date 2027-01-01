@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01 23:34",
+ "updated": "2027-01-02 03:09",
  "lookback_days": 30,
  "status": "ok",
- "count": 276,
+ "count": 271,
  "errors": [],
  "items": [
   {
@@ -1170,6 +1170,54 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403"
   },
   {
+   "date": "20261222",
+   "code": "468530",
+   "name": "프로티나",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "류지영",
+   "rcept_no": "20261222000157",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000157"
+  },
+  {
+   "date": "20261222",
+   "code": "468530",
+   "name": "프로티나",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "최병산",
+   "rcept_no": "20261222000156",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000156"
+  },
+  {
+   "date": "20261222",
+   "code": "468530",
+   "name": "프로티나",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이홍원",
+   "rcept_no": "20261222000155",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000155"
+  },
+  {
+   "date": "20261222",
+   "code": "468530",
+   "name": "프로티나",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "윤태영",
+   "rcept_no": "20261222000153",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000153"
+  },
+  {
    "date": "20261221",
    "code": "008930",
    "name": "한미사이언스",
@@ -1867,6 +1915,18 @@
   },
   {
    "date": "20261216",
+   "code": "181710",
+   "name": "NHN",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "최대주주등소유주식변동신고서",
+   "filer": "NHN",
+   "rcept_no": "20261216801721",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801721"
+  },
+  {
+   "date": "20261216",
    "code": "008930",
    "name": "한미사이언스",
    "group": "매수계획",
@@ -2131,6 +2191,18 @@
   },
   {
    "date": "20261216",
+   "code": "181710",
+   "name": "NHN",
+   "group": "매수계획",
+   "type": "⑤ 지분 변동",
+   "tone": "수급",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "이준호",
+   "rcept_no": "20261216000391",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000391"
+  },
+  {
+   "date": "20261216",
    "code": "196170",
    "name": "알테오젠",
    "group": "보유",
@@ -2140,6 +2212,18 @@
    "filer": "알테오젠",
    "rcept_no": "20261216000271",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271"
+  },
+  {
+   "date": "20261215",
+   "code": "468530",
+   "name": "프로티나",
+   "group": "매수계획",
+   "type": "⑧ 기타",
+   "tone": "사안별",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "프로티나",
+   "rcept_no": "20261215901341",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901341"
   },
   {
    "date": "20261215",
@@ -3172,150 +3256,6 @@
    "filer": "허련",
    "rcept_no": "20261202000449",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449"
-  },
-  {
-   "date": "20261202",
-   "code": "060720",
-   "name": "KH바텍",
-   "group": "매수계획",
-   "type": "⑧ 기타",
-   "tone": "사안별",
-   "title": "교환청구권행사",
-   "filer": "KH바텍",
-   "rcept_no": "20261202900648",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900648"
-  },
-  {
-   "date": "20261202",
-   "code": "003490",
-   "name": "대한항공",
-   "group": "매수계획",
-   "type": "⑧ 기타",
-   "tone": "사안별",
-   "title": "기타경영사항(자율공시)",
-   "filer": "대한항공",
-   "rcept_no": "20261202800686",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800686"
-  },
-  {
-   "date": "20261202",
-   "code": "003490",
-   "name": "대한항공",
-   "group": "매수계획",
-   "type": "⑧ 기타",
-   "tone": "사안별",
-   "title": "기타경영사항(자율공시)",
-   "filer": "대한항공",
-   "rcept_no": "20261202800613",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800613"
-  },
-  {
-   "date": "20261202",
-   "code": "005930",
-   "name": "삼성전자",
-   "group": "2027후보",
-   "type": "⑤ 지분 변동",
-   "tone": "수급",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "정다운",
-   "rcept_no": "20261202000438",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000438"
-  },
-  {
-   "date": "20261202",
-   "code": "003490",
-   "name": "대한항공",
-   "group": "매수계획",
-   "type": "⑧ 기타",
-   "tone": "사안별",
-   "title": "특수관계인과의내부거래",
-   "filer": "대한항공",
-   "rcept_no": "20261202000437",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000437"
-  },
-  {
-   "date": "20261202",
-   "code": "003490",
-   "name": "대한항공",
-   "group": "매수계획",
-   "type": "⑧ 기타",
-   "tone": "사안별",
-   "title": "특수관계인에대한증여",
-   "filer": "대한항공",
-   "rcept_no": "20261202000436",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000436"
-  },
-  {
-   "date": "20261202",
-   "code": "003490",
-   "name": "대한항공",
-   "group": "매수계획",
-   "type": "⑧ 기타",
-   "tone": "사안별",
-   "title": "[첨부정정]주요사항보고서(회사합병결정)",
-   "filer": "대한항공",
-   "rcept_no": "20261202000427",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000427"
-  },
-  {
-   "date": "20261202",
-   "code": "005930",
-   "name": "삼성전자",
-   "group": "2027후보",
-   "type": "⑤ 지분 변동",
-   "tone": "수급",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "이병현",
-   "rcept_no": "20261202000255",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255"
-  },
-  {
-   "date": "20261202",
-   "code": "005930",
-   "name": "삼성전자",
-   "group": "2027후보",
-   "type": "⑤ 지분 변동",
-   "tone": "수급",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "김태섭",
-   "rcept_no": "20261202000059",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059"
-  },
-  {
-   "date": "20261202",
-   "code": "005930",
-   "name": "삼성전자",
-   "group": "2027후보",
-   "type": "⑤ 지분 변동",
-   "tone": "수급",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "황이태",
-   "rcept_no": "20261202000050",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050"
-  },
-  {
-   "date": "20261202",
-   "code": "005930",
-   "name": "삼성전자",
-   "group": "2027후보",
-   "type": "⑤ 지분 변동",
-   "tone": "수급",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "이인영",
-   "rcept_no": "20261202000003",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003"
-  },
-  {
-   "date": "20261202",
-   "code": "005930",
-   "name": "삼성전자",
-   "group": "2027후보",
-   "type": "⑤ 지분 변동",
-   "tone": "수급",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "부좌영",
-   "rcept_no": "20261201000441",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441"
   }
  ],
  "alerts": [
