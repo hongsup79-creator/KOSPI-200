@@ -1,0 +1,54 @@
+name: 전 종목 주도주 스캔
+
+on:
+  schedule:
+    # 평일 19:30 KST (= 10:30 UTC) — 밤 10시 23분 EP·신호 점검 전에 준비
+    - cron: "30 10 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt pykrx
+
+      - name: 일별 전 종목 시세 캐시 복원
+        uses: actions/cache/restore@v4
+        with:
+          path: data/cache/daily
+          key: scan-daily-${{ github.run_id }}
+          restore-keys: scan-daily-
+
+      - name: 스캔
+        run: python scripts/scan_market.py
+
+      - name: 일별 전 종목 시세 캐시 저장
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/cache/daily
+          key: scan-daily-${{ github.run_id }}
+
+      - name: 결과 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/scan/leaders.json data/scan/history.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "data: 주도주 스캔 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase -X theirs origin main
+          git push
